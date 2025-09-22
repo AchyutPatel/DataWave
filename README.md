@@ -83,18 +83,6 @@ Server runs on `ws://localhost:8080` by default.
 
 ---
 
-## 📸 Screenshots
-
-> Add your screenshots here (UI, file transfer, chat window).
-> Example:
-
-```
-![Homepage](screenshots/home.png)
-![File Transfer](screenshots/transfer.png)
-```
-
----
-
 ## 🏷️ Tags
 
 ```
